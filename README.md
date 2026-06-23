@@ -3,10 +3,10 @@
 ## Features
 
 - **Alpaca authentication** with API keys loaded securely from environment variables (`.env`)
-- **Historical OHLCV data** — downloads 30+ days of 5-minute bars for any symbol
-- **Historical chart** — price (with high/low wicks + close line) and volume, rendered with matplotlib
-- **Real-time quote streaming** — live bid/ask quotes over Alpaca's websocket feed
-- **Live quote UI** — a Streamlit app where you type a ticker and watch Bid / Ask / Last Trade update automatically
+- **Historical OHLCV data** - downloads 30+ days of 5-minute bars for any symbol
+- **Historical chart** - price (with high/low wicks + close line) and volume, rendered with matplotlib
+- **Real-time quote streaming** - live bid/ask quotes over Alpaca's websocket feed
+- **Live quote UI** - a Streamlit app where you type a ticker and watch Bid / Ask / Last Trade update automatically
 
 ## Project structure
 
@@ -44,7 +44,7 @@ mini-market-terminal/
    ALPACA_SECRET_KEY=your_secret_key_here
    ```
 
-   (Get free paper-trading keys at <https://alpaca.markets> — use the Paper Trading dashboard.)
+   (Get free paper-trading keys at <https://alpaca.markets> - use the Paper Trading dashboard.)
 
 ## Usage
 
@@ -82,7 +82,7 @@ python data_connector.py
 ## Notes
 
 - Free Alpaca accounts use the **IEX** data feed (set throughout the code), which is sufficient for this project.
-- All trading is on Alpaca's **paper** (simulated) environment — no real money is involved.
+- All trading is on Alpaca's **paper** (simulated) environment - no real money is involved.
 
 ## Tech stack
 
