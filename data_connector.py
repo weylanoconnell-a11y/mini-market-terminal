@@ -59,15 +59,15 @@ def start_quote_stream(symbol: str, on_quote):
 
 
 # Self-Test
-if __name__ == "__main__":
-    df = get_historical_bars("AAPL", days=30)
-    print(f"Rows downloaded: {len(df)}")
-    print(df.head())
-    print(df.columns.tolist())
+# if __name__ == "__main__":
+    # df = get_historical_bars("AAPL", days=30)
+    # print(f"Rows downloaded: {len(df)}")
+    # print(df.head())
+    # print(df.columns.tolist())
 
 
 # During Market Hours
-# if __name__ == "__main__":
-    # def printer(q):
-    # print(f"{q.symbol}  bid={q.bid_price}  ask={q.ask_price}")
-    # start_quote_stream("AAPL", printer)
+if __name__ == "__main__":
+    def printer(q):
+        print(f"{q.symbol}  bid={q.bid_price}  ask={q.ask_price}")
+    start_quote_stream("AAPL", printer)
